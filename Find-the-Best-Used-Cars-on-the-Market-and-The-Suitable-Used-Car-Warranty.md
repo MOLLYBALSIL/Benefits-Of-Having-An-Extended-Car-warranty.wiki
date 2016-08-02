@@ -1,0 +1,11 @@
+The region can offer fantastic brand new cars with all the latest features as well as excellent second-hand cars that will serve you well for years. There are scores of good reasons for buying a second-hand motor as opposed to a brand new vehicle. Buy a nearly-new car after it has been on the road for a year or so and you’ll be able to avoid the huge 40% depreciation drop seen by most cars during their first twelve months of use. Do make sure you take a good look at the paperwork and check that the details on the documents match up with everything you have been told, and look for evidence of a full service history and the last used [insurance plan.](http://www.ted.com/profiles/5774259)
+
+Ask the questions you need to
+
+Make sure you get to see the car in dry and light conditions when you head out to view it. Such conditions usually mean that faults cannot be hidden by darkness and rain. You should feel free to ask as many questions as you need to. You may even wish to run a quick history check if you require extra peace of mind.
+Don’t be swayed by price tag alone
+
+You’ll also need to ensure that you’ll be able to afford the running costs. A low price tag can be influential, but you’ll still need[ to pay for tax, insurance ](https://www.newscastic.com/news/choose-the-best-auto-insurance-plan-for-your-vehicle-3261201/)and fuel. Many drivers go through their entire road lives without ever buying a brand new car, expressing no regrets about doing so. The second-hand market can cater for a huge series of tastes, budgets and requirements. If you have never bought a second-hand car before, you may wish to ask a more experienced person to advise you and head out to the forecourts with you to help you avoid making a regrettable purchase.
+
+
+The second-hand market can cater for a wealth of tastes and budgets, so help is at hand if you do need to obtain a vehicle but can’t or don’t want to fork out for a brand new model. Buy a brand new car and you may be shocked to see its value fall by 40% within just a year of use. This helps to explain why so many drivers are heading straight to the used car market when they need to replace their old vehicle. You may be able to make an exceptional saving by part-exchanging your old motor too.
